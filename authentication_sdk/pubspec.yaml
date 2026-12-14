@@ -1,0 +1,7 @@
+# Reusable Dart authentication SDK package metadata.
+name: authentication_sdk
+description: Reusable Dart client library for the AuthKit authentication API.
+version: 0.1.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
