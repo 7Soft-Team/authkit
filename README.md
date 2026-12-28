@@ -40,3 +40,4 @@ The project documentation is organized into the following sections:
 - Farooq
 - Mazen
 - Ali
+- azz
